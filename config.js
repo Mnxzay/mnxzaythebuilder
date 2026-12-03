@@ -47,7 +47,7 @@ const DISCORD = "@atumalakdaa";
    Só duas cores: o resto do tema (cartões, bordas, brilhos) se ajusta sozinho. */
 const TEMA = {
   destaque: "#893bca",   // cor principal: botões ao passar o mouse, barra, detalhes
-  fundo:    "#893bca"    // cor de fundo do site (use um tom bem escuro)
+  fundo:    "#0f0817"    // cor de fundo do site (use um tom bem escuro)
 };
 
 
