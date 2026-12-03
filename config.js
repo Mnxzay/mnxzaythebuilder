@@ -16,9 +16,9 @@ const SITE = {
   subtitulo:      "Minecraft Builder",            // abaixo do nome, no rodapé
   fotoPrincipal:  "img/foto-principal.jpg",              // foto grande do início (troque o arquivo ou o caminho)
 
-  tituloInicio:   "Construindo mundos.\nCriando experiências.",
-  textoInicio:    "Sou Mnxzay, Minecraft Builder. Transformo ideias em ambientes e experiências únicas dentro do Minecraft.",
-  botaoProjetos:  "Explorar projetos",
+  tituloInicio:   "Construindo mundos.",
+  textoInicio:    "Sou Mnxzay, Um Minecraft Builder. Transformo ideias em contruções únicas dentro do Minecraft.",
+  botaoProjetos:  "Ver projetos",
   botaoDiscord:   "Meu Discord",
 
   projetosTitulo: "Projetos selecionados.",
@@ -47,7 +47,7 @@ const DISCORD = "@atumalakdaa";
    Só duas cores: o resto do tema (cartões, bordas, brilhos) se ajusta sozinho. */
 const TEMA = {
   destaque: "#893bca",   // cor principal: botões ao passar o mouse, barra, detalhes
-  fundo:    "#080B12"    // cor de fundo do site (use um tom bem escuro)
+  fundo:    "#893bca"    // cor de fundo do site (use um tom bem escuro)
 };
 
 
@@ -57,8 +57,8 @@ const TEMA = {
    nome     = texto depois do valor final */
 const META = {
   atual: 164,
-  objetivo: 500,
-  nome: "Placa de vídeo"
+  objetivo: 600,
+  nome: "Melhorar o PC"
 };
 
 
