@@ -46,7 +46,7 @@ const DISCORD = "@atumalakdaa";
    Use códigos de cor em hexadecimal (ex.: #3b82f6). Dica: pesquise "color picker".
    Só duas cores: o resto do tema (cartões, bordas, brilhos) se ajusta sozinho. */
 const TEMA = {
-  destaque: "#A9C0E3",   // cor principal: botões ao passar o mouse, barra, detalhes
+  destaque: "#893bca",   // cor principal: botões ao passar o mouse, barra, detalhes
   fundo:    "#080B12"    // cor de fundo do site (use um tom bem escuro)
 };
 
