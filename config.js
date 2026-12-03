@@ -56,7 +56,7 @@ const TEMA = {
    objetivo = quanto quer juntar (em R$)
    nome     = texto depois do valor final */
 const META = {
-  atual: 124,
+  atual: 164,
   objetivo: 500,
   nome: "Placa de vídeo"
 };
