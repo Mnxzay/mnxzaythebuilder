@@ -161,7 +161,7 @@ const PROJETOS = [
     servidor: "Space Craft",
     descricao: "Spawn da Space Craft decorado no tema Natalino.",
     imagens: [
-      "img/projetos/spacenatal.jpg"
+      "img/projetos/spacenatal.png"
     ]
   }
 ];
