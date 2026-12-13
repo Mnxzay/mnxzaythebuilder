@@ -148,12 +148,22 @@ const PROJETOS = [
     ]
   },
   {
+  {
     nome: "Wey Smp",
     categoria: "Comissões",
     servidor: "Wey SMP",
     descricao: "Spawn de servidor SMP com casas medievais, árvores gigantes, lampiões e logo flutuante entre as nuvens.",
     imagens: [
       "img/projetos/wey-smp-1.jpg"
+    ]
+  },
+  {
+    nome: "Space Craft Decoração",
+    categoria: "Comissões",
+    servidor: "Space Craft",
+    descricao: "Spawn da Space Craft decorado no tema Natalino.",
+    imagens: [
+      "img/projetos/spacenatal.jpg"
     ]
   }
 ];
