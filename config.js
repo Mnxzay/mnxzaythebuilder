@@ -85,7 +85,7 @@ const CATEGORIAS = ["Arenas", "Terraforming", "Comissões"];
    nota    = texto curto no lugar da descrição (pode deixar "") */
 const DESTAQUES = {
   favorito:  {"projeto": "Ruínas Místicas", "nota": "", "foto": 4},
-  comissao:  {"projeto": "Wey Smp", "nota": "", "foto": 1}
+  comissao:  {"projeto": "Space Craft Decoração", "nota": "", "foto": 1}
 };
 
 
