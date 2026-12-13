@@ -14,7 +14,7 @@ const SITE = {
   tituloAba:      "MNXZAY — Minecraft Builder",   // texto que aparece na aba do navegador
   nome:           "MNXZAY",                       // nome no topo e no rodapé
   subtitulo:      "Minecraft Builder",            // abaixo do nome, no rodapé
-  fotoPrincipal:  "img/foto-principal.jpg",              // foto grande do início (troque o arquivo ou o caminho)
+  fotoPrincipal:  "img/denji.jpg",              // foto grande do início (troque o arquivo ou o caminho)
 
   tituloInicio:   "Construindo mundos.",
   textoInicio:    "Sou Mnxzay, Um Minecraft Builder. Transformo ideias em contruções únicas dentro do Minecraft.",
@@ -46,10 +46,9 @@ const DISCORD = "@atumalakdaa";
    Use códigos de cor em hexadecimal (ex.: #3b82f6). Dica: pesquise "color picker".
    Só duas cores: o resto do tema (cartões, bordas, brilhos) se ajusta sozinho. */
 const TEMA = {
-  destaque: "#6C9BFF",   // cor principal: botões ao passar o mouse, barra, detalhes
-  fundo:    "#070B14"    // cor de fundo do site (use um tom bem escuro)
+  destaque: "#EFCB8B",
+  fundo:    "#14100A"
 };
-
 
 /* ╔═══════════════ 3. META (barra no topo) ═══════════════╗
    atual    = quanto você já ganhou (só o número, em R$)
