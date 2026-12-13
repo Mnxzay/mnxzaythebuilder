@@ -14,10 +14,10 @@ const SITE = {
   tituloAba:      "MNXZAY — Minecraft Builder",   // texto que aparece na aba do navegador
   nome:           "MNXZAY",                       // nome no topo e no rodapé
   subtitulo:      "Minecraft Builder",            // abaixo do nome, no rodapé
-  fotoPrincipal:  "img/denji.jpg",              // foto grande do início (troque o arquivo ou o caminho)
+  fotoPrincipal:  "img/denji.jpg",                // foto grande do início (troque o arquivo ou o caminho)
 
   tituloInicio:   "Construindo mundos.",
-  textoInicio:    "Sou Mnxzay, Um Minecraft Builder. Transformo ideias em contruções únicas dentro do Minecraft.",
+  textoInicio:    "Sou Mnxzay, Minecraft Builder. Transformo ideias em construções únicas dentro do Minecraft.",
   botaoProjetos:  "Ver projetos",
   botaoDiscord:   "Meu Discord",
 
@@ -46,8 +46,8 @@ const DISCORD = "@atumalakdaa";
    Use códigos de cor em hexadecimal (ex.: #3b82f6). Dica: pesquise "color picker".
    Só duas cores: o resto do tema (cartões, bordas, brilhos) se ajusta sozinho. */
 const TEMA = {
-  destaque: "#EFCB8B",
-  fundo:    "#14100A"
+  destaque: "#EFCB8B",   // cor principal: botões ao passar o mouse, barra, detalhes
+  fundo:    "#14100A"    // cor de fundo do site (use um tom bem escuro)
 };
 
 /* ╔═══════════════ 3. META (barra no topo) ═══════════════╗
@@ -69,9 +69,9 @@ const META = {
    • pixelado:  true se a logo for pixel art pequena (fica nítida), senão false
    • quadrado:  true para deixar os cantos da logo arredondados, senão false */
 const SERVIDORES = [
-  {"nome": "Space Craft", "imagem": "img/servidores/space-craft.png", "pixelado": true, "quadrado": false},
-  {"nome": "Wey SMP", "imagem": "img/servidores/wey-smp.png", "pixelado": false, "quadrado": false},
-  {"nome": "KinnoMC", "imagem": "img/servidores/kinnomc.png", "pixelado": false, "quadrado": false}
+  {"nome": "Space Craft", "imagem": "img/servidores/space-craft.png", "pixelado": true,  "quadrado": false},
+  {"nome": "Wey SMP",     "imagem": "img/servidores/wey-smp.png",     "pixelado": false, "quadrado": false},
+  {"nome": "KinnoMC",     "imagem": "img/servidores/kinnomc.png",     "pixelado": false, "quadrado": false}
 ];
 
 
@@ -85,7 +85,7 @@ const CATEGORIAS = ["Arenas", "Terraforming", "Comissões"];
    nota    = texto curto no lugar da descrição (pode deixar "") */
 const DESTAQUES = {
   favorito:  {"projeto": "Ruínas Místicas", "nota": "", "foto": 4},
-  comissao:  {"projeto": "Wey Smp", "nota": ""}
+  comissao:  {"projeto": "Wey Smp", "nota": "", "foto": 1}
 };
 
 
@@ -146,7 +146,6 @@ const PROJETOS = [
       "img/projetos/torre-3.jpg"
     ]
   },
-  {
   {
     nome: "Wey Smp",
     categoria: "Comissões",
